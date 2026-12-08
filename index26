@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MegaFawn: Gilgamesh</title>
-  <meta name="description" content="MegaFawn's GILGAMESH, an avant-garde puppet opera debuting at HERE's Puppetopia, April 2027.">
+  <meta name="description" content="MegaFawn's GILGAMESH, a megalithic puppet opera. World premiere at HERE Theater, NYC, April 2027.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@
       background: #000;
       color: var(--magenta);
       font-family: monospace;
-      font-size: 19px;          /* was the browser default (~16px) */
+      font-size: 19px;
       line-height: 1.55;
       margin: 0;
       padding: 50px 24px;
@@ -71,7 +71,21 @@
 
     a { color: var(--yellow); }
 
-    .hl { color: var(--yellow); }
+    /* Intro: small mask image beside the text */
+    .intro {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .intro img {
+      width: 110px;
+      flex-shrink: 0;
+    }
+    .intro p { margin: 0; }
+    .intro .title {
+      color: var(--yellow);
+      font-weight: 900;
+    }
 
     /* Big yellow donate link */
     .donate {
@@ -86,7 +100,23 @@
       text-decoration: underline;
     }
 
-    /* Image + video side by side, stacking on phones */
+    /* Fundraiser video (YouTube), full width, 16:9 */
+    .main-video {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 4px solid var(--border-color);
+      margin: 0 0 2rem;
+    }
+    .main-video iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Mask image + Vimeo video side by side, stacking on phones */
     .hero {
       display: flex;
       flex-wrap: wrap;
@@ -124,6 +154,11 @@
     }
     .tiers li { margin: .6rem 0; }
     .tiers b { color: var(--yellow); }
+
+    .footnote {
+      color: var(--grey);
+      font-size: .8em;
+    }
 
     .fragment {
       color: var(--grey);
@@ -192,6 +227,7 @@
       body { padding: 28px 16px; font-size: 18px; }
       h1 { font-size: 32px; }
       .donate a { font-size: 21px; }
+      .intro img { width: 80px; }
     }
   </style>
 </head>
@@ -200,18 +236,89 @@
 
   <h1>MEGAFAWN // GILGAMESH</h1>
 
-  <p>
-    The MegaFawn Collective's
-    [<a href="https://instagram.com/megafawnx" target="_blank" rel="noopener">ig</a>]
-    "GILGAMESH" will debut at HERE's PUPPETOPIA in April 2027 as an avant-garde retelling
-    of the first epic: the mystic ontology of climate collapse, the origins of patriarchy,
-    queer love &amp; war, writing and the bicameral "sentient" mind.
+  <div class="intro">
+    <img src="images/TabletsJokeMask.jpeg" alt="Tablets and joke mask" width="400" height="700">
+    <p>
+      <a href="https://instagram.com/megafawnx" target="_blank" rel="noopener">MegaFawn Collective</a>
+      presents <span class="title">GILGAMESH</span>, a Megalithic Puppet Opera retelling the
+      world’s “first story” of hidden queer love, civilizational lust for immortality, and
+      ecological catastrophe. Become a supporter of our world premiere production at HERE
+      Theater in New York City, April 2027.
+    </p>
+  </div>
+
+  <p class="donate">
+    <a href="https://here.app.getcuebox.com/o/CCTQ0T6B/donate/9RH7JHTQ">
+      * Donate Now! (tax deductible!) *
+    </a>
+  </p>
+
+  <div class="main-video">
+    <iframe
+      src="https://www.youtube.com/embed/ZZQBs26p1BY?si=AHZTe_aZCBTk4Pl9"
+      title="MegaFawn Gilgamesh fundraiser video"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
+  </div>
+
+  <h2>Gifts for Donors</h2>
+
+  <p>Donations through HERE Arts' portal are tax deductible, and can be accompanied by gifts:</p>
+
+  <figure>
+    <img src="images/gifts.png" alt="Donor gifts: posters, cranky show, zine" width="800" height="400">
+  </figure>
+
+  <ul class="tiers">
+    <li><b>$12+</b> — a mini paratextual Gilgamesh zinelet (digital or physical)</li>
+    <li><b>$120+</b> — a risograph poster of the major characters, or the cuneiform map of NYC's G line</li>
+    <li><b>$240+</b> — a bite-sized cranky show of tablets I–V</li>
+    <li><b>$600+</b> — both posters, the cranky and a paratext zine</li>
+    <li><b>$1800+</b> — a private performance of The Epic of Gilgamesh for you and ten of your closest friends (within NYC metro area)</li>
+  </ul>
+
+  <p class="footnote">
+    * Donation levels are reckoned in Sumerian fashion, in multiples of 12 and 60, the
+    numbers of the Mesopotamian base-60 (sexagesimal) system that still gives us 60-minute
+    hours and 360° circles.
   </p>
 
   <p class="donate">
     <a href="https://here.app.getcuebox.com/o/CCTQ0T6B/donate/9RH7JHTQ">
-      * Support the Project at HERE (tax deductible!) *
+      * Support this retelling of the world's first flood story (tax deductible!) *
     </a>
+  </p>
+
+  <h2>Origin Story</h2>
+
+  <p>
+    Kalan fell in love with Gilgamesh while teaching it to high schoolers over covid in a
+    Cascadian Forest School and became determined to develop a deep and strange incarnation.
+    He pilled Ron, and since then, the two have dived into profound Mesopotamian abysses,
+    prototyping puppets and sets, composing the score, connecting with international scholars,
+    and growing the show piece by piece in the Pacific Northwest &amp; NYC.
+  </p>
+
+  <figure>
+    <img src="images/ogsketches.png" alt="Original sketches" width="500" height="350">
+  </figure>
+
+  <p>
+    In 2026 we built the show up in a residency at Flux Factory and performed fragments, glosses
+    and paratexts of the Epic all up and down NYC's entire G train, culminating in three sold-out
+    work-in-progress shows at Future Space in Queens.
+  </p>
+
+  <figure>
+    <img src="images/7thAVEziggurat.jpg" alt="G Train Ziggurat at 7th Ave" width="500" height="500">
+  </figure>
+
+  <p>
+    Now, with the support of the Jim Henson Foundation, we are debuting tablets I–V at HERE
+    Theater's Puppetopia in April 2027, and we are fundraising to train our expanded ensemble
+    of puppeteers and musicians, improve puppetry design and ergonomics, and enhance our set
+    design and musical score.
   </p>
 
   <div class="hero">
@@ -227,59 +334,6 @@
     </div>
   </div>
   <script src="https://player.vimeo.com/api/player.js"></script>
-
-  <h2>Origin Story</h2>
-
-  <p>
-    We fell in love with Gilgamesh while teaching it to high schoolers over covid in a
-    Cascadian Forest School and became determined to develop a deep and strange incarnation
-    of the story.
-  </p>
-  <p>
-    Since then, we have grown the project there and in NYC with the support of the
-    Jim Henson Foundation.
-  </p>
-
-  <figure>
-    <img src="images/ogsketches.png" alt="Original sketches" width="400" height="300">
-  </figure>
-
-  <p>
-    In 2026 we built it up in a residency at Flux Factory and performed fragments, glosses
-    and paratexts of the Epic all up and down NYC's G train in preparation for three sold-out
-    in-progress shows at Future Space in Queens.
-  </p>
-
-  <figure>
-    <img src="images/7thAVEziggurat.jpg" alt="G Train Ziggurat at 7th Ave" width="500" height="500">
-  </figure>
-
-  <p>
-    We will be debuting tablets I–V at HERE Theater's Puppetopia in April 2027, and are now
-    fundraising for the latter half of the expanded production, with better sets, puppets
-    and production and a threefold increased cast.
-  </p>
-
-  <h2>Gifts for Donors</h2>
-
-  <p>Donations through HERE Arts' portal are tax deductible, and can be accompanied by gifts:</p>
-
-  <figure>
-    <img src="images/gifts.png" alt="Donor gifts: posters, cranky show, zine" width="800" height="400">
-  </figure>
-
-  <ul class="tiers">
-    <li><b>$100</b> — a risograph poster of the major characters, or the cuneiform map of NYC's G line</li>
-    <li><b>$250+</b> — a bite-sized cranky show of tablets I–V</li>
-    <li><b>$500+</b> — both posters, the cranky and a paratext zine</li>
-    <li><b>$2000+</b> — a short private showing in the NYC area</li>
-  </ul>
-
-  <p class="donate">
-    <a href="https://here.app.getcuebox.com/o/CCTQ0T6B/donate/9RH7JHTQ">
-      * Support the Project at HERE (tax deductible!) *
-    </a>
-  </p>
 
   <figure>
     <img src="images/biomes.jpeg" alt="Biomes / voyage" width="800" height="300">
@@ -304,7 +358,6 @@
     <img src="images/GilgaFemme.jpeg" alt="Gilgamesh femme" width="300" height="300" loading="lazy">
     <img src="images/ForestofCedars.jpeg" alt="Forest of Cedars" width="300" height="300" loading="lazy">
     <img src="images/Utnapishtim.jpeg" alt="Utnapishtim" width="300" height="300" loading="lazy">
-    <img src="images/VenusMarkheaded.jpg" alt="Venus Markheaded" width="300" height="300" loading="lazy">
   </div>
 
   <div class="sizzle">
